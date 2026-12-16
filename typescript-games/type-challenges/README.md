@@ -1,7 +1,74 @@
-# Type Challenges — Personal Solutions
+# TypeScript Type Challenges
 
-This repository contains my personal solutions and notes while practicing challenges from the original [Type Challenges](https://github.com/type-challenges/type-challenges) project.
+A structured collection of TypeScript type-level programming challenges and solutions.
 
-I am **not** the owner, author, or maintainer of Type Challenges. All challenge descriptions, test cases, documentation, and other original project materials belong to their respective owners and contributors.
+The purpose of this repository is to develop a deep understanding of TypeScript's type system through practical problem-solving rather than memorizing syntax.
 
-This repository is maintained only for educational purposes and to track my TypeScript learning progress. For the official project, source material, contribution guidelines, and license information, please visit the [original Type Challenges repository](https://github.com/type-challenges/type-challenges).
+## Learning Objectives
+
+- Master TypeScript fundamentals and advanced types.
+- Understand Generics and Type Inference.
+- Practice `keyof`, `typeof`, and Indexed Access Types.
+- Master Conditional Types and Mapped Types.
+- Understand Template Literal Types.
+- Learn Recursive Types.
+- Develop problem-solving skills through progressively difficult challenges.
+- Write reusable, maintainable, and type-safe TypeScript code.
+
+## Project Structure
+
+```text
+type-challenges/
+│
+├── challenges/          # Original challenge descriptions
+│
+├── solutions/           # My implementations
+│   ├── warm-up/
+│   ├── easy/
+│   ├── medium/
+│   ├── hard/
+│   └── extreme/
+│
+├── README.md
+└── PROGRESS.md
+```
+
+## Difficulty Levels
+
+| Level   | Description                                |
+| ------- | ------------------------------------------ |
+| Warm-up | Introduction to TypeScript type challenges |
+| Easy    | Fundamental type manipulation              |
+| Medium  | Intermediate and advanced type programming |
+| Hard    | Complex type-level problem-solving         |
+| Extreme | Advanced TypeScript type system challenges |
+
+## My Approach
+
+For every challenge:
+
+1. Read and understand the problem.
+2. Identify the TypeScript concepts involved.
+3. Attempt an independent solution.
+4. Test the implementation against the provided test cases.
+5. Research alternative approaches.
+6. Document important concepts and mistakes.
+7. Update `PROGRESS.md`.
+8. Commit and push the solution to GitHub.
+
+## Progress Tracking
+
+See [PROGRESS.md](./PROGRESS.md) for completed, ongoing, and pending challenges.
+
+## Official Resources
+
+- [Type Challenges](https://github.com/type-challenges/type-challenges)
+- [TypeScript Documentation](https://www.typescriptlang.org/docs/)
+- [TypeScript Playground](https://www.typescriptlang.org/play/)
+- [Type Challenges Online](https://tsch.js.org/)
+
+## Repository
+
+All solutions and learning progress are maintained in this repository.
+
+**Goal:** Develop professional-level TypeScript skills through consistent practice, experimentation, and deep understanding.
