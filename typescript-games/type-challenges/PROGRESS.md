@@ -6,18 +6,18 @@ Track completed challenges, concepts learned, and improvements throughout my Typ
 
 | Difficulty | Total Challenges | Completed | Status          |
 | ---------- | ---------------: | --------: | --------------- |
-| Warm-up    |                1 |         0 | Not Started     |
+| Warm-up    |                1 |         1 | Completed       |
 | Easy       |               13 |         0 | Not Started     |
 | Medium     |              104 |         0 | Not Started     |
 | Hard       |               39 |         0 | Not Started     |
 | Extreme    |               17 |         0 | Not Started     |
-| **Total**  |          **174** |     **0** | **Not Started** |
+| **Total**  |          **174** |     **1** | **In Progress** |
 
 _Counts represent the initial challenge set; verify against the generated playground before treating them as definitive._
 
 ## 1. Warm-up
 
-- [ ] 00013 - Hello World
+- [x] 00013 - Hello World
 
 ## 2. Easy
 
@@ -51,7 +51,7 @@ _Counts represent the initial challenge set; verify against the generated playgr
 
 ## Milestones
 
-- [ ] Complete Warm-up challenges.
+- [x] Complete Warm-up challenges.
 - [ ] Complete all Easy challenges.
 - [ ] Complete all Medium challenges.
 - [ ] Complete all Hard challenges.

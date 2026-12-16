@@ -20,14 +20,16 @@ The purpose of this repository is to develop a deep understanding of TypeScript'
 ```text
 type-challenges/
 │
-├── challenges/          # Original challenge descriptions
+├── challenges/   # Original challenge descriptions
 │
-├── solutions/           # My implementations
+├── solutions/    # My implementations
 │   ├── warm-up/
 │   ├── easy/
 │   ├── medium/
 │   ├── hard/
 │   └── extreme/
+|
+├── test/         # Test here
 │
 ├── README.md
 └── PROGRESS.md
