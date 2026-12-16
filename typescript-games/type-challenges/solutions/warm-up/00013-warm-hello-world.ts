@@ -29,4 +29,4 @@ type cases = [Expect<NotAny<HelloWorld>>, Expect<Equal<HelloWorld, string>>];
 
 /* _____________ Your Code Here _____________ */
 
-type HelloWorld = any; // expected to be a string
+type HelloWorld = string; // expected to be a string
